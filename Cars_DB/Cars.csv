@@ -1,0 +1,13 @@
+Id;BrandId;Name;Horsepower
+1;1;Camry;249
+2;1;Corolla;122
+3;1;Land Cruiser;415
+4;2;M3;510
+5;2;X5;340
+6;2;320i;184
+7;3;Mustang;450
+8;3;Focus;150
+9;3;Explorer;300
+10;4;A4;190
+11;4;RS6;600
+12;4;Q7;249
